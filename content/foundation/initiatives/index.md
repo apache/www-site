@@ -12,14 +12,14 @@ To learn more and sponsor, email [fundraising@apache.org](mailto:fundraising@apa
 
 The [Tooling Initiative](http://tooling.apache.org/) helps ASF’s open source project communities streamline development, automate repetitive tasks, reduce technical debt, and better collaborate. Additional Initiatives are in the planning stages including security capabilities that meet the EU's Cyber Resilience Act (CRA) and US’s CISA recommendations. New products being developed under the Tooling Initiative are separate from the tools developed by [ASF Infrastructure](https://infra.apache.org/).
 
-The Initiative requires an increase to the ASF's annual budget by $500K per year to maintain the Foundation's commitment to the highest standards of software development and community support. To meet these financial goals, the ASF has launched a new fundraising campaign to fund its Tooling Initiative. We thank [Alpha-Omega](https://alpha-omega.dev/) for contributing funds to seed the initiative.
+The Initiative requires an increase to the ASF's annual budget by $500K per year to maintain the Foundation's commitment to the highest standards of software development and community support. To meet these financial goals, the ASF has launched a new fundraising campaign to fund its Tooling Initiative. We thank [Alpha-Omega](https://alpha-omega.dev/) for contributing funds to seed the initiative, and [Apple](https://www.apple.com/) for providing additional backing.
 
 <div class="row">
     <div class="initiatives-block">
         <h3>Progress Towards 3-year funding goal</h3>
         <div class="init-progress-bar">
             <div class="init-progress-bar-fill" style="width: 50%">
-                <div class="init-progress-bar-text"><div class="triangle"></div> <div id="funding-level">50%</div></div>
+                <div class="init-progress-bar-text"><div class="triangle"></div> <div id="funding-level">75%</div></div>
             </div>
         </div>
     </div>
