@@ -75,6 +75,16 @@ Terms for generative AI tools change frequently, and the ASF does not maintain a
 
 If a specific clause is unclear or raises a licensing question for an Apache contribution, ask on [legal-discuss@](/foundation/mailinglists.html#foundation-legal) before contributing.
 
+## What if a tool's terms prohibit using outputs to build competing AI models or products? {#competing-use-clauses}
+
+Many commercial AI tools prohibit using their service or outputs to develop competing AI models or products, or to train other models. Whether such a clause blocks a contribution under condition 1 depends on its effect on the contribution and downstream users:
+
+- **Competing projects or training corpora:** If the contribution is for an Apache project that builds competing AI models, synthetic training or distillation datasets, or products in that vendor's competitive scope, do not use that vendor's tool for that contribution. Doing so may violate the vendor's terms and undermine your entitlement under section 4 of the ICLA.
+- **Ordinary Apache software:** For projects outside that competitive scope (such as libraries, servers, data systems, or build tools), a clause that prohibits you from using the service or output to develop competing AI models does not by itself fail condition 1, provided the terms still grant you sufficient rights to contribute the output under Apache-2.0 and do not require you to pass restrictions on to downstream recipients.
+- **Downstream or field-of-use limits still fail:** Any clause that restricts how downstream recipients may use or redistribute software containing the output (for example, non-commercial limits or requiring downstream users to accept vendor terms) fails condition 1, regardless of how it is worded.
+
+When a clause uses broad language (such as "competing products" beyond model training) and its effect on downstream Apache-2.0 users is unclear, ask on [legal-discuss@](/foundation/mailinglists.html#foundation-legal) before contributing. As with the checklist above, condition 2 and section 5 of the ICLA still apply.
+
 ## What about publishing AI-generated content publicly?
 The guidance above covers contributions to code and documentation repositories. Different rules can apply when AI-generated text is published to the public: project announcements, security advisories, blog posts, release notes, and website content.
 
