@@ -163,7 +163,7 @@ has the power to establish rules and procedures for the day to day
 management of the communities for which the PMC is responsible, including
 the composition of the PMC itself. See further discussion about the role of the
 PMC [chair](/dev/pmc.html#chair) and [why chairs are
-officers](/foundation/faq.html#why-are-PMC-chairs-officers).
+officers](/foundation/faq.html#why-are-pmc-chairs-officers-of-the-corporation).
 
 The [ASF Bylaws](/foundation/bylaws.html) (section 6.3) define a PMC and the position
 of chair. Some emails help to clarify:
