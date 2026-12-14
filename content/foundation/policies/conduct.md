@@ -101,6 +101,8 @@ addressing it, you may report compliance issues in confidence to:
 * **Executive Vice President of The Apache Software Foundation**
 * Or one of the ASF's designated volunteers
 
+To file a formal complaint, [use this template to submit your report](/foundation/policies/conduct-complaint-template).
+
 The President (or a designated officer) may refer a report to the relevant PMC
 if the issue is project-specific, or handle it directly in Foundation-wide
 cases. Privacy and discretion will be respected in all cases.
