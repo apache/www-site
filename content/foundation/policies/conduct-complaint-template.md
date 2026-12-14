@@ -21,15 +21,15 @@ Code of Conduct Formal Complaint
 
 PARTIES INVOLVED
 
-Name of accuser:
+Name of reporter:
     ASF title:
     Email address:
 
-Name of accused:
+Name of alleged offender:
     ASF title (if known):
     Email address (if known):
 
-Are you willing to enter into mediation with the accused? (yes or no)
+Are you willing to enter into mediation with the alleged offender? (yes or no)
 
 
 INCIDENT DETAILS
