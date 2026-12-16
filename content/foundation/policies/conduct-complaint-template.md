@@ -21,7 +21,7 @@ Code of Conduct Formal Complaint
 
 PARTIES INVOLVED
 
-Name of reporter:
+Name of reporter*:
     ASF title:
     Email address:
 
@@ -30,6 +30,8 @@ Name of alleged offender:
     Email address (if known):
 
 Are you willing to enter into mediation with the alleged offender? (yes or no)
+    Mediation is optional, and choosing not to go forward with mediation
+    will not affect the outcome of your report.
 
 
 INCIDENT DETAILS
@@ -81,6 +83,12 @@ the best of my knowledge and belief.
 
 Signature:
     (type your name here)
+
+* You can choose to file anonymously, and the case will still be reviewed to
+  the best of our ability without identifying information. However, please be
+  advised that a lack of identifying information will make it more difficult
+  to examine the case, and we will not be able to update you on the status of
+  your report.
 ```
 
 <script>
