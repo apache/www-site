@@ -83,6 +83,7 @@ For inclusion in an Apache Software Foundation product, we consider the followin
 - [EPICS Open License]( https://epics-controls.org/epics-open-license/)
 - [Zero-Clause BSD (0BSD)](https://opensource.org/license/0bsd/)
 - [TCL/TK License](https://spdx.org/licenses/TCL.html)
+- [SunPro License](https://spdx.org/licenses/SunPro.html)
 
 Many of these licenses have specific attribution terms that the project needs to adhered to, often by [adding 
 them to the NOTICE file](/dev/licensing-howto.html). Ensure you are doing this when including these works. 

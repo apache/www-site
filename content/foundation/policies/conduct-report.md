@@ -60,6 +60,8 @@ suspension) when a ruling requires them.
 Reports arrive at **conduct@apache.org**. This is a private, unarchived alias
 which goes to the Chair.
 
+Reporters should [use this template to submit their report](/foundation/policies/conduct-complaint-template).
+
 Reports may also arrive by other routes: direct to the President or EVP, or
 referred by a PMC that cannot handle a matter itself. The Code also allows the
 President to refer a project-specific report back to the relevant PMC [3].

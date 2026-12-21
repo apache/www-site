@@ -268,6 +268,12 @@ ASF Targeted Sponsors provide the Foundation with contributions for specific act
             <div class="logo-caption">Atlassian</div>
         </a>
     </div>
+        <div class="logo-card">
+        <a target="_blank" rel="sponsored" href="https://www.codeant.ai/">
+            <img src="images/CodeAnt-logo.png"/>
+            <div class="logo-caption">CodeAnt AI</div>
+        </a>
+    </div>
     <div class="logo-card">
         <a target="_blank" rel="sponsored" href="https://www.datadoghq.com/">
             <img src="images/datadog_logo_70x75.png"/>

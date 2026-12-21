@@ -192,7 +192,7 @@ Once the board approves the resolution (typically at the next monthly meeting), 
 Yes, they are officers of the corporation, and no, they are not necessarily "Members". PMC Chairs are appointed by the board to be the 
 Vice President of their top level project and to serve as the Chair of their 
 Project Management Committee. [Read an explanation why PMC Chairs are legal officers of the
-corporation](../foundation/faq.html#why-are-PMC-chairs-officers). 
+corporation](../foundation/faq.html#why-are-pmc-chairs-officers-of-the-corporation). 
 
 PMC Chairs/VPs are not necessarily Members of the ASF. Members of 
 a PMC and the Chair/VP have merit within their project, which is different from 
