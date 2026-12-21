@@ -287,6 +287,56 @@ most recent first. Generated from the published minutes.</p>
 <td>discussed</td>
 </tr></tbody></table>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#attachment-12">2026-11-18</a> &mdash; Jeff Genender<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>RAI November Board Report
+
+* Apache LLMAO, the Foundation's AI gateway at llm.apache.org, added two
+  open-weight models and now documents setup for five coding agents. Since
+  early November the gateway logs each request, under published Terms of Use,
+  so the service can be shaped by real usage; prompts stay on the gateway host
+  for about ninety days, readable only by admins, and responses are never
+  kept. Engineering work restructured the fleet control plane and delivered a
+  capacity-planning page that has already flagged one under-sized rental.
+* Other platform work plan progress
+  https://github.com/apache/rai-private/blob/main/services/refractory/work-plan.md:
+  * **A1:** llmao serves all of the workbench&rsquo;s model calls; this week&rsquo;s ASVS
+    scans ran on it. Backup and restore needs to be tested.
+  * **A2, A5:** In progress.
+  * **A6:** Research indicates community MCP servers can run in LLMAO with
+    additions of config.
+  * **B1:** Partial. Scans and memory recall go through llmao, but the
+    workbench still holds provider credentials.
+  * **B13:** Not needed. Memory&rsquo;s index was built on CouchDB without the
+    spike.
+  * **B2:** Run registry, stop, reattach and orphaned-run cleanup are
+    deployed. Workspace scoping isn&rsquo;t started; a design is drafted.
+  * **B6:** Deployed. Entries with provenance and version history are stored
+    in the object store and indexed in CouchDB.
+  * **B7:** Deployed. `search`, `get`, `recall` and `write` work through the
+    API and from agent code.
+  * **B8:** Deployed. The page lets you browse, search, ask, view an entry&rsquo;s
+    history and review entries. Writing an entry by hand has no form yet.
+  * **B9:** Started. ASVS scans write guidance and findings to `dom-scan` in
+    production. Agents don&rsquo;t read from memory yet, and the exit criteria
+    aren&rsquo;t measured.
+* The team is tracking our GPU rentals against the budget approved in August
+  2026.
+  * vast.ai (http://vast.ai) is $2,133 for September and October, versus
+    $2,000 budget.
+  * Runpod (http://runpod.io) is $3,732 for September and October, versus
+    $12,000 budget.
+* Hired new Platform Lead Nov 1 using the budget authorized during the Special
+  Meeting on 10/28/2026
+* **Education / Outreach / Engagement**
+  * We published a new blog section and two posts at
+    https://rai.apache.org/blog/ --we are also coordinating with M&amp;P to help
+    amplify RAI highlights.
+  * Andrew Musselman presented the latest progress with RAI during
+    Fundraising&rsquo;s Q4 Sponsor meeting; two Platinum Sponsors expressed interest
+    and asked for additional information following the call.
+  * RAI is working with Fundraising on onboarding a small handful of possible
+    Initiative backers.
+* Hosted a RAI Round Table with 18 attendees on November 11, 2026</pre>
 <h3 id="2026-10-21"><a href="2026/board_minutes_2026_10_21.html#attachment-12">2026-10-21</a> &mdash; Jeff Genender<a class="headerlink" href="#2026-10-21" title="Permalink">&para;</a></h3>
 <pre>* Survey for AI usage completed and results completed.
 * LLMAO is passing traffic from ASVS scans and other pipelines on Gofannon

@@ -243,6 +243,239 @@ most recent first. Generated from the published minutes.</p>
 <p><strong>Please note.</strong> The board approves the minutes of a meeting at the meeting after it, and they are published then - so the most recent meeting is not usually here. ASF Members can read the <a href="https://svn.apache.org/repos/private/foundation/board/">draft</a> in the board's own repository until it is.</p>
 <p>[<a href="https://www.apache.org/foundation/records/minutes/">raw</a>] the published minutes, which are the record. [<a href="./">main index</a>]</p>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#cloudberry">2026-11-18</a> &mdash; in the Incubator's report<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>Cloudberry is an advanced and mature open-source Massively Parallel
+Processing (MPP) database, derived from the open-source version of
+Greenplum Database&reg;️ but built on a more modern PostgreSQL 14 kernel,
+whereas Greenplum is based on PostgreSQL 12. This upgrade brings enhanced
+enterprise capabilities, making Cloudberry well-suited for data
+warehousing, large-scale analytics, and AI/ML workloads.
+
+Cloudberry has been incubating since 2024-10-11.
+
+### Three most important unfinished issues to address before graduating:
+
+ 1. Grow the contributor and community to ensure long-term sustainability.
+ 2. Publish a few more Apache releases following the ASF release
+ processes.
+
+### Are there any issues that the IPMC or ASF Board need to be aware of?
+No.
+
+### How has the community developed since the last report?
+- Mailing list activity: 31, 80, and 77 messages on the dev mailing list
+  in August, September, and October 2026 (including GitHub Discussions
+  mirrored to the list), from 19, 27, and 18 participants. Topics covered
+  technical proposals, release votes, and Apache-related process.
+- GitHub Discussions: 2, 14, and 7 new threads in August, September, and
+  October 2026.
+- Code contributions: 183 pull requests from 31 authors were merged into
+  the main repository from August to October 2026, plus 69 more across
+  cloudberry-pxf, cloudberry-backup, cloudberry-go-libs, and
+  cloudberry-site. More than 10 contributors made their first commit to
+  the main repository.
+- Community diversity: 36 different people authored merged pull requests
+  across the project repositories from August to October 2026. Based on
+  commit email domains, contributions came from several organizations
+  (including HashData, Yandex/DoubleCloud, ZTE, Alibaba, and Tantor Labs)
+  and from many individual contributors. Upstream PostgreSQL commits
+  backported to the stable branch also bring in fixes by the PostgreSQL
+  community.
+- Governance and votes: votes were held publicly on the dev and
+  general@incubator lists. They included the Command Center donation vote
+  and IP clearance, and three release votes for 2.2.0 (RC1 and RC2 were
+  cancelled after license review feedback, and RC3 passed). The PPMC also
+  voted in a new committer.
+- The community continued its public bi-weekly meetings, holding five
+  meetings from August through October 2026 (the October 2 meeting was
+  skipped for the Chinese national holidays). Discussions covered the
+  2.2.0 release and license compliance, planning for 3.0, CI, ecosystem
+  projects, documentation, and community governance.
+- New Committer: Alena Rybakina was announced as a new committer on
+  November 6, 2026. Alena has contributed ORCA and planner fixes to the
+  main and REL_2_STABLE branches, leads the VACUUM statistics work, and
+  actively reviews pull requests.
+- Contributor workflow improvements:
+  - Active contributors were added as repository collaborators so that
+    their pull requests can run CI without waiting for a committer's
+    approval.
+  - GitHub auto-merge was enabled for the core repository,
+    cloudberry-backup, and cloudberry-site.
+  - The community discussed its backport and branch management policy for
+    the stable branch, and where topic branches should live
+    (apache/cloudberry or personal forks).
+- Consensus building: the community discussed which of the overlapping
+  `pxf_fdw` and external table implementations to prioritize. As a result,
+  `pxf_fdw` was removed from the core and is maintained in cloudberry-pxf.
+- Users asked questions and shared integrations on the dev list, for
+  example a "Who is using Apache Cloudberry?" thread and bulk loading from
+  Apache Arrow through ODBC (adbcBridge).
+- Many technical discussions took place on GitHub Discussions and the dev
+  mailing list. New proposals included an Iceberg subsystem design for
+  datalake_fdw, logical replication between two Cloudberry clusters,
+  VACUUM statistics, pluggable cumulative statistics, an agent-native
+  analytical database, a series of Anser runtime-filter ideas
+  (instrumentation, Bloom filter experiments, adaptive join, and Robust
+  Predicate Transfer), an ORCA selectivity fix, better parallel scans for
+  AO/AOCS tables, bundling pgvector, data encryption and privacy
+  protection, continuous SQLancer fuzzing, and Cloudberry as PostgreSQL 19
+  extensions. In November, a new proposal explored vectorized execution as
+  a pure extension.
+- Responsible AI use: the community discussed an AI-assisted experiment to
+  rebase the codebase onto PostgreSQL 19, focusing on how to keep code
+  quality and ownership clear when AI is used for core development.
+- Graduation: with 2.2.0 released, the community agreed to start the
+  graduation discussion. Ed Espino will start the discussion on the
+  dev@cloudberry and general@incubator mailing lists, and the community
+  plans to use the Incubator's graduation self-assessment tool.
+- Cloudberry Command Center donation:
+  - The donation vote passed on August 14, and the IP clearance passed on
+    September 7.
+  - The repository transfer to the ASF is in progress (INFRA-28370).
+- Events and outreach:
+  - SmartData 2026 (Moscow, September 23): a Cloudberry booth offered a
+    live demo of the main branch (upcoming 3.0), including intra-segment
+    parallelism and MERGE.
+  - PGConf.Asia 2026 (November 17-18): Max Yang will give a
+    Cloudberry-related talk.
+
+### How has the project developed since the last report?
+- Core development (main branch, upcoming 3.0):
+  - Started the Cloudberry 3.0 release discussion on the dev list and
+    created a GitHub milestone to track 3.0 work.
+  - Removed `gpcontrib/pxf_fdw` and `gpcontrib/gpmapreduce` from the core,
+    starting with 3.0.
+  - datalake_fdw (Iceberg MVP in progress): merged Parquet read and write
+    through Arrow, S3 storage I/O with pluggable storage backends, and
+    Arrow/Parquet C++ in the Rocky Linux build images.
+  - ORCA: implemented parallel append, allowed in-place UPDATE plans for
+    append-optimized tables, and fixed a series of correctness issues.
+  - Planner and executor: fixed ndistinct-by-segments estimates for
+    partitioned tables, `forceDistRandom` handling in subquery pull-up,
+    and range-pair NULL adjustment under outer joins. Sorts that spill to
+    disk now report the `work_mem` they wanted.
+  - Observability and AI: added `pg_query_state` to `gp_stats_collector`.
+    Vector, full-text, and hybrid search tools were added to the MCP
+    server.
+  - Security and stability: added missing privilege checks to three `gp_*`
+    admin functions. Also fixed a walreceiver crash, an IPv6 crash left
+    over from the PostgreSQL 16 merge, and two AQUMV rewrite errors found
+    by fuzzing.
+  - In review: a fix for a distributed snapshot race during commit, query
+    progress for PostgreSQL 16, VACUUM statistics, and upgrades of the
+    bundled Orafce and pg_hint_plan.
+- 2.x stable branch (REL_2_STABLE):
+  - Upgraded the PostgreSQL kernel to 14.10, and merged the first part of
+    the 14.10 to 14.11 backport.
+  - Backported CVE fixes from upstream PostgreSQL (21 commits) and
+    cherry-picked more than 75 commits from the main branch.
+- Ecosystem and sub-repositories:
+  - cloudberry-pxf:
+    - Shipped with 2.2.0, with Rocky Linux 10 CI completed and an ASF
+      Category X dependency (org.json) removed.
+    - Added build support for Cloudberry 3.x (PostgreSQL 16 headers) and
+      observability functions (`pxf_stat_activity`, `pxf_cancel_backend`).
+    - Started PXF 3.0 development, which aligns PXF versions with
+      Cloudberry versions. The work moved PXF to Java 17, Spring Boot 3.5,
+      and Tomcat 10, and upgraded Hadoop client dependencies to 3.3.6.
+    - In review: Hive 2.x, an Iceberg plugin from GreengageDB/pxf, and
+      parallel scan in the PXF FDW.
+    - S3 tests now use RustFS instead of the MinIO image.
+  - cloudberry-backup:
+    - Shipped with 2.2.0.
+    - Added database filters to gpbackman and synced gpbackup history with
+      the standby coordinator. CI now tests against both main and the 2.x
+      stable branch.
+    - New pull requests in review add foreign data wrapper backup, PAX
+      restore fixes, and file-hash-based incremental backup for heap and
+      AO tables.
+  - cloudberry-go-libs: shipped with 2.2.0, including the license and
+    NOTICE fixes.
+  - Other ecosystem work:
+    - WAL-G 3.0.9 was released.
+    - SQLancer added support for Cloudberry, contributed upstream by a
+      community member. It has already found several long-standing bugs.
+    - Cloudberry PostGIS packaging is in review.
+    - Several third-party tools added support for Cloudberry: CloudDM,
+      BladePipe, LibreDB Studio, and Tabularis.
+    - Apache MADlib was retired to the Attic. Community members are
+      discussing how to continue supporting its users.
+- Release, CI, and packaging:
+  - Release:
+    - **Released Apache Cloudberry (Incubating) 2.2.0**, with Leonid
+      Borchuk as release manager, covering the core repository,
+      cloudberry-backup, cloudberry-pxf, and cloudberry-go-libs. It
+      includes more than 1,000 commits since 2.1.0.
+    - RC1 and RC2 were cancelled to fix license compliance issues,
+      including a legacy third-party copyright notice in three management
+      scripts. For RC3, the PPMC and IPMC votes ran in parallel, as newly
+      allowed by the Incubator. RC3 passed the PPMC vote on October 27 and
+      the IPMC vote on October 31. The release was promoted on November 3
+      and announced on November 6.
+    - Registered Apache Cloudberry in the ASF export control (ECCN)
+      matrix. Binary LICENSE/NOTICE files for the convenience packages are
+      in progress.
+    - Post-release follow-ups were tracked on the dev list, including
+      final tags and GitHub Releases for all sub-repositories and
+      improvements to the release checklist.
+  - CI workflows:
+    - Added a GitHub Actions workflow for the gpMgmt Behave tests and
+      aligned the suite with the Greenplum suite. The suite has already
+      exposed and fixed defects in gpinitsystem, gpcheckcat, and
+      gprecoverseg.
+    - Added WAL replication regression tests to CI.
+    - Added Ubuntu 26.04 LTS to the test matrix, with a new build image.
+    - Meson build system support is ready for review. It will run
+      alongside Autoconf.
+- Website and documentation:
+  - Added an AI documentation assistant (kapa.ai) and an "Open in ChatGPT
+    / Claude" option on documentation pages.
+  - Launched a sizing calculator: https://cloudberry.apache.org/sizing/
+  - Updated the documentation and build guides for 2.2.0, and added
+    ecosystem pages for the new third-party tools.
+  - Added a 20+ chapter Cloudberry Core Internals handbook to the main
+    repository (apache/cloudberry#1971). Integrating it into the website
+    is in review (apache/cloudberry-site#412).
+  - Published new blog posts, including "Previewing Apache Cloudberry
+    2.2", the August 2026 incubation report, and "Apache Cloudberry: Two
+    Years in the Apache Incubator".
+  - A community activity dashboard is in development for the website.
+
+### How would you assess the podling's maturity?
+Please feel free to add your own commentary.
+
+- [ ] Initial setup
+- [ ] Working towards first release
+- [ ] Community building
+- [X] Nearing graduation
+- [ ] Other:
+
+### Date of last release:
+
+ - November 6, 2026 - Apache Cloudberry (Incubating) 2.2.0
+
+### When were the last committers or PPMC members elected?
+
+- November 6, 2026 - Alena Rybakina was announced as a new committer.
+
+### Have your mentors been helpful and responsive?
+
+Yes.
+
+### Is the PPMC managing the podling's brand / trademarks?
+
+Yes.
+
+### Signed-off-by:
+
+- [ ] (cloudberry) Roman Shaposhnik
+   Comments:
+- [ ] (cloudberry) Willem Ning Jiang
+   Comments:
+- [ ] (cloudberry) Kent Yao
+   Comments:
+
+### IPMC/Shepherd notes:</pre>
 <h3 id="2026-08-19"><a href="2026/board_minutes_2026_08_19.html#cloudberry">2026-08-19</a> &mdash; in the Incubator's report<a class="headerlink" href="#2026-08-19" title="Permalink">&para;</a></h3>
 <pre>&nbsp;Apache Cloudberry is an advanced and mature open-source Massively Parallel
 Processing (MPP) database, derived from the last open-source version of the

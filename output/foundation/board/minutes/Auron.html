@@ -275,6 +275,122 @@ most recent first. Generated from the published minutes.</p>
 <td>approved</td>
 </tr></tbody></table>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#attachment-H">2026-11-18</a> &mdash; Lei Wang<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>### Auron
+
+Auron is an open-source accelerator for big-data query engines, powered by
+native vectorized execution. Auron has completed integrations with compute
+engines including Apache Spark&trade; and Apache Flink&reg;, as well as open-source
+lakehouse formats Apache Paimon&trade;, Apache Iceberg&trade; and Apache Hudi. Apache
+Auron has passed all TPC-DS/TPC-H benchmark cases. Compared to Apache Spark
+3.5, Apache Auron runs ~2&times; faster and saves ~50% cluster resources.
+
+**Project state:** Ongoing, with high activity.
+
+The first months as a top-level project (TLP), after graduating from the
+Apache Incubator in September 2026, have been the most active in the project's
+history: 30 pull requests were merged in October alone &mdash; the highest monthly
+count on record, compared with roughly 90 commits across the entire
+July&ndash;September quarter &mdash; spanning new native operator/function coverage,
+correctness fixes, performance work, and the remaining post-graduation
+housekeeping. The community elected its first new committer since graduation
+(linfeng, lyne7-sc) after a successful vote on the dev list, and the first
+post-graduation release is being prepared end-to-end through the TLP release
+flow.
+
+**Current activity (last month):**
+
+* **New native execution coverage:** next_day, trunc, array_contains,
+  array_distinct and array_union are now executed natively; decimal residual
+  predicates are supported in native Iceberg Parquet scan pruning;
+  `_partition` metadata columns in native Iceberg scans; non-UTC timestamp
+  coverage in native datediff; a shared native memory manager and spill
+  coordinator with coordinated spilling for native host memory; hybrid
+  hash-join fallback for large build sides; parallel reading for tables with
+  many small files.
+* **Correctness and robustness:** aligned native float ordering with Spark
+  semantics; preserved literal parameters during expression fallback; fixed
+  freezing of selected UDAF accumulator rows, shared row indices for
+  aggregates with different FILTER predicates, zero-column round-robin shuffle
+  presort, union input partition mapping during plan rewrites,
+  WindowGroupLimit fusion with multiple window expressions, sort-merge join
+  fallback timing metrics under output backpressure, and missing locality in
+  NativeRDD; stale Celeborn PID files no longer block CI startup; Parquet
+  row-group statistics pruning metrics restored.
+* **Performance:** batch serialization optimized with SIMD byte transposition;
+  LZ4/ZSTD codec contexts reused across IPC blocks; Spark memory overhead
+  factors now honored when computing the native memory budget; native
+  environment initialization made retriable after failure; native engine now
+  builds with stable Rust.
+* **Housekeeping:** native conversion diagnostics added to and documented in
+  the Auron Spark UI (and the Auron tab hidden when Auron is disabled);
+  continued Clippy lint cleanup.
+
+**Releases:**
+
+Apache Auron 8.0.0 (v8.0.0-incubating) &mdash; 2026-07-18 (most recent release; made
+during incubation). No release has been cut since graduation; the first
+post-graduation release (targeting the v8.x line) is being prepared end-to-end
+against the new TLP release process (see Plans below).
+
+**Community:**
+
+The dev@auron.apache.org list remains active, answering user questions and
+discussing contributions in a timely manner; GitHub issues and pull requests
+are reviewed and merged promptly. In October, 30 PRs were merged by 7 distinct
+contributors, including external (non-committer) contributors, which is a
+healthy sign for the community. A committer nomination for linfeng (lyne7-sc,
+AntGroup) was brought to the dev list and passed its vote, making him the
+first committer elected since graduation. Contributions continue to be driven
+by multiple organizations. The PMC stands at 22 members: the 18 committers
+elevated by the graduation resolution plus the four former incubator mentors.
+
+**Committers and PMC:**
+
+* Most recent committer addition: October 2026 &mdash; linfeng (lyne7-sc, AntGroup),
+  following a successful vote on the dev list. The committer roster now stands
+  at 19.
+* Most recent PMC member addition: September 2026 &mdash; per the graduation
+  resolution all 18 existing committers became PMC members, and the four
+  former incubator mentors remain on the PMC (22 members in total).
+* Diversity: the PMC and committer rosters span more than ten distinct
+  organizations, and no single employer dominates the project.
+
+**Plans:**
+
+* Cut the first post-graduation release (targeting the v8.x line) end-to-end
+  through the TLP release flow, including the dist/release repositories, KEYS,
+  and signed artifacts, and exercise the new monthly/quarterly release
+  cadence.
+* Complete the remaining post-graduation housekeeping (TLP release tooling,
+  branding cleanup) and finish any outstanding website-checklist items in
+  coordination with the Brand Committee.
+* Onboard the newly elected committer and continue growing the contributor
+  base.
+
+**Issues:**
+
+There are no Board-level issues at this time.
+
+**Health report:**
+
+The project is healthy. Development velocity reached an all-time high in the
+first months as a TLP, the contributor base is growing with external
+contributors from multiple organizations, user questions are answered on dev@,
+the first post-graduation committer was elected through the standard community
+process, and the governance transition to a 22-member TLP PMC has been clean.
+The PMC is following the monthly reporting obligation for newly graduated
+projects and is completing the remaining post-graduation housekeeping.
+
+**Branding, legal and infrastructure:**
+
+* Branding: the website (auron.apache.org) and the GitHub repository
+  consistently use the Apache Auron name and logo; incubating references were
+  removed from both upon graduation. Any remaining website-checklist items
+  will be completed in coordination with the Brand Committee.
+* Legal: no legal issues to report.
+* Infrastructure: no infrastructure issues. The release process now targets
+  the project's TLP dist repositories.</pre>
 <h3 id="2026-10-21"><a href="2026/board_minutes_2026_10_21.html#attachment-M">2026-10-21</a> &mdash; Lei Wang<a class="headerlink" href="#2026-10-21" title="Permalink">&para;</a></h3>
 <pre>Project description:
 Apache Auron is an open‑source accelerator for big‑data query engines, powered

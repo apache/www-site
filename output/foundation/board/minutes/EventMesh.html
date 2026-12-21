@@ -275,6 +275,52 @@ most recent first. Generated from the published minutes.</p>
 <td>approved</td>
 </tr></tbody></table>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#attachment-Z">2026-11-18</a> &mdash; Eason Chen<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>Description:
+The mission of Apache EventMesh is the creation and maintenance of software
+related to a fully serverless platform used to build distributed event-driven
+applications.
+Project Status:
+Current project status: Ongoing. Issues for the board: none.
+Membership Data: Apache EventMesh was founded 2023-03-22 (3 years ago). There
+are currently 54 committers and 16 PMC members in this project. The
+Committer-to-PMC ratio is roughly 7:2.
+Community changes, past month:
+- No new PMC members. Last addition was Jianbo Liu on 2024-01-05.
+- No new committers. Last addition was Zikang Chen on 2025-01-28.
+Project Activity: Cluster HA &amp; Ownership Hardening (continued) &mdash; Merged PR
+#5422, closing nine cluster ownership, takeover and subscription defects
+(#5413&ndash;#5421) found by a new verification suite: graceful-shutdown Nacos
+deregistration, Kafka storage message loss when one instance owns multiple
+topics, partition-ownership deadlock after scale-out, fencing-token boot-order
+freeze, local-only stale-client eviction, cluster-wide subscription discovery
+exposing a single subscriber, and heartbeat placeholder-address publication.
+Delivery Reliability &mdash; Merged PR #5427: register the ACK callback before a
+delivery becomes visible to poll(), closing the poll-returns-unackable-event
+window (#5426). Merged PR #5423: stop reading heartbeat load fields as part of
+the instance address, fixing malformed cross-instance addresses (#5417/#5428).
+Build &amp; Release &mdash; Merged PR #5425: publish the runtime image for linux/arm64
+as well, moving to multi-arch container delivery (#5424). Work in flight (open
+PRs raised in October) &mdash; gRPC stream message loss during subscriber churn
+(#5429), fencing of acks for deliveries without partition scope (#5434), A2A
+usage-guide fixes replacing the non-public A2AProtocolTransportObject with the
+CloudEvent API (#5430/#5431), and re-enabling the testGetProtocolAdaptor test
+(#5435). Two new bug reports from an external production user are pending
+triage: clustered HTTP ACK returning 404 without advancing offsets (#5432) and
+pending deliveries after single-node restart replay ACKs (#5433).
+Monthly Metrics (October 2026):
+- Commits merged to the default branch: 4
+- Pull requests opened: 9 (4 merged, 5 still open at month end)
+- Issues opened: 14; issues closed: 11
+- Active contributors: Eason Chen (qqeasonchen), Lyin-OTTF, mytang0,
+  sharanggupta, f497196689 (bug reporter)
+Community Health:
+October was a stabilization month: the merged-PR volume (4) is lower than the
+previous sprint, but the project closed an 11-issue hardening batch and merged
+all four of its fixes the same day they were raised, showing fast turnaround.
+Issue intake remained steady at 14, including two detailed bug reports from an
+external production user &mdash; a healthy signal of real-world adoption. Overall
+community health is good.</pre>
 <h3 id="2026-10-21"><a href="2026/board_minutes_2026_10_21.html#attachment-AE">2026-10-21</a> &mdash; Eason Chen<a class="headerlink" href="#2026-10-21" title="Permalink">&para;</a></h3>
 <pre>## Description:
 The mission of Apache EventMesh is the creation and maintenance of software
