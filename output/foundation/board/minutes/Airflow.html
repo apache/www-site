@@ -275,6 +275,149 @@ most recent first. Generated from the published minutes.</p>
 <td>approved</td>
 </tr></tbody></table>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#attachment-C">2026-11-18</a> &mdash; Bolke de Bruin<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>## Description:
+The mission of Apache Airflow is the creation and maintenance of software
+related to workflow automation and scheduling that can be used to author and
+manage data pipelines. Apache Airflow is a platform to programmatically
+author, schedule and monitor workflows.
+
+## Project Status:
+Current project status: Ongoing (high activity)
+
+Issues for the board: After submitting the report in August, Airflow was
+asked to submit the report in September and October. We asked if that was a
+mistake but never got an answer. The agenda tool still shows "missing
+reports in September and October". We submitted our quarterly report in
+August, and this is the next quarterly report. We ask the Board to confirm
+the reporting schedule for Airflow and to correct the record in the agenda
+tool. There are no other Board-level issues.
+
+Summary: The project is very active and releases regularly. Airflow 3.4.0
+was released in this period. This report covers the time since the August
+report (2026-08-12 to 2026-11-11). The main challenge is reviewer load and
+the concentration of merges in a small group - see Community Health. The
+community made several decisions on pull requests and CI (automated checks)
+to handle the growing number of contributions.
+
+## Membership Data:
+The Apache Airflow PMC was established on 2018-12-19.
+There are currently 79 committers and 43 PMC members in this project.
+
+Community changes, past quarter:
+- No new PMC members. Last addition was Pavan Kumar on 2026-08-08.
+- No new committers. Last additions were made before the August report
+  (Przemys&lstrok;aw Mirowski on 2026-06-30).
+
+A committer and PMC growth round started in late September and is still
+running.
+
+## Project Activity:
+Releases since the August report (Airflow 3.3.1 of 2026-08-12 was in that
+report):
+- Airflow 3.4.0 + Task SDK 1.4.0 (2026-11-06) - feature release, see below
+- Airflow 3.3.2 + Task SDK 1.3.2 (2026-09-17) - bugfix release
+- Python API Client 3.3.1 (2026-08-17) and 3.3.2 (2026-09-21)
+- 12 provider release waves (wave date, then release date): 2026-08-18
+  (08-23), 08-25 (08-29), 09-09 (09-14), 09-22 (09-29), 10-02 (10-05),
+  10-06 (10-13), 10-14 (10-17), 10-17 (10-19), 10-20 (10-24), 10-29 and
+  10-31 (Common AI 1.1.0) (both 11-01), 11-03 (11-09). An accelerated
+  11-10 wave is currently under vote. The waves were run by five release
+  managers (Hussein Awala, Niko Oliveira, Vincent Beck, Shahar Epstein and
+  Jarek Potiuk).
+- Votes in progress: Python Client 3.4.0, and 1.0.0 of the Java, Go and
+  TypeScript SDKs (2026-11-09/10). These will be the first stable releases
+  of non-Python Dag authoring SDKs.
+
+Airflow 3.4.0 highlights:
+- Task Loops (AIP-111): a task group can repeat until a condition is true.
+- The Dag Importer (AIP-85, experimental): users can write a full Dag in
+  TypeScript, Go, Java or YAML.
+- Hardened Debian trixie-based production images are now the default.
+  The older bookworm/source-built images become "legacy" and will be
+  removed in 3.5.0 (decided by lazy consensus on dev@).
+- Python 3.10 is no longer supported (lazy consensus).
+- Cyclic TaskGroup dependencies are deprecated in 3.4 and will be rejected
+  in 3.5.
+- About 20 security fixes, many of them found by AI-assisted scanning. 18
+  CVEs were announced on users@ on 2026-11-09.
+
+Other decisions:
+- AIP-104 (Iterable Tasks and Task Spreading) was accepted by vote
+  (2026-10-08). The YAML Dag format was accepted by lazy consensus
+  (2026-10-13).
+- New providers for DuckDB and Modal were accepted. A Hugging Face
+  provider is in discussion.
+
+Brand:
+- An npm scope that impersonated the project (@apache-airflow) was
+  recovered with help from VP Brand Management. The official TypeScript
+  SDK is now published as @apache-airflow/ts-sdk
+
+## Community Health:
+Activity is very high and growing. In the PMC's view (we have no
+measurement of it), AI-assisted contributions are the main driver of change
+in the community's dynamics.
+
+Numbers (2026-08-12 to 2026-11-11, compared with the previous 3 months):
+- PRs opened: 4926 (+20% from 4099)
+- PRs merged: 3594 (+27% from 2835)
+- Issues opened: 482 (-15% from 569)
+- dev@: about 940 messages in 219 threads, similar to the previous
+  quarter (966). users@: 66 messages, almost all announcements; most user
+  support happens on Slack.
+- User questions: we have no measurement for Slack. On GitHub, in the
+  same period, 313 of 482 new issues (65%) and 25 of 34 new Discussions
+  got a reply from a person other than the author (bots not counted). 85
+  issues have no comment at all, and 6 Discussions are marked as
+  answered. The numbers show that people respond, not the quality of the
+  answers.
+
+Observations:
+- Merge throughput grew faster than PR inflow. This may mean that the new
+  process measures (PR limits, auto-merge) help maintainers keep up, but
+  their effect is not measured yet. Reviewer load is still our main
+  bottleneck, and the PMC is actively discussing how to grow the number
+  of trusted reviewers without lowering the bar.
+- Coverage (snapshot for 2026-08-13 to 2026-11-12): 36 people merged
+  PRs, 26 of them ten or more. Merges are concentrated: five people did
+  about 62% of the merges and one about 24%. This is a risk. Six people
+  announced the releases since the August report and at least four PMC
+  members sent CVE announcements.
+- Language SDKs (Go, Java, TypeScript) are drawing a new group of
+  contributors, mostly from Taiwan, Korea and Japan.
+- Events: Airflow Summit 2026 (Austin, Aug 31 - Sep 2), Airflow
+  Contributor Day at Community Over Code Glasgow, Airflow Summit "Online
+  Reconnect" (Nov 4-5), the Airflow birthday party (Seoul, Oct 7), Airflow
+  Korea x AWSKRUG meetup (Sep 18), Airflow Open Spaces at PyCon TW, and
+  upcoming Airflow &amp; Magpie meetups/sprints in Tokyo (Nov 16), Seoul
+  (Nov 21) and Taipei (Nov 24). The monthly Town Halls, "PR of the Month"
+  and "Rookie PR of the Month" continue, and the annual Airflow user
+  survey ran in August/September. A group of MLH Fellowship students are
+  contributing this fall.
+- The project takes part in the ASF security scanning programme.
+
+Process decisions (all on dev@):
+- LLM-generated PRs: the August report had no conclusion. Since then, by
+  lazy consensus: contributors without write access can have at most 5
+  open PRs (210 PRs from 21 contributors were closed in the first cleanup;
+  automatic enforcement waits for INFRA-28454), agent-drafted PR
+  descriptions need a human-written summary, and auto-merge is enabled for
+  PRs to main.
+- CI capacity: by our own estimate, Airflow at times used close to 30% of
+  the shared ASF GitHub runner pool, and other projects asked for a
+  change. Self-hosted runners for scheduled runs and maintainers' PRs
+  were accepted by lazy consensus (2026-10-22) and are running.
+- Fork-based CI for external contributors ("Your PR, your CI") is not
+  accepted yet. A lazy consensus result (2026-10-23) was withdrawn on
+  2026-10-27 because earlier objections had not been confirmed as
+  withdrawn, and the discussion was reopened
+  (https://lists.apache.org/thread/h5qsfqthmsqoh5j7wyy12r90mnnvz8kt). A
+  vote started on 2026-11-04 was cancelled on 2026-11-07 to fix workflow
+  problems found during the vote. A new vote will follow; until then it
+  runs only as an opt-in pilot. The community also agreed (lazy consensus,
+  2026-11-10) to keep CI and development-process proposals apart from
+  AIPs.</pre>
 <h3 id="2026-10-21"><a href="2026/board_minutes_2026_10_21.html#section-7D">2026-10-21</a> &mdash; Bolke de Bruin<a class="headerlink" href="#2026-10-21" title="Permalink">&para;</a></h3>
 <pre>No report was submitted.</pre>
 <h3 id="2026-09-16"><a href="2026/board_minutes_2026_09_16.html#section-7C">2026-09-16</a> &mdash; Bolke de Bruin<a class="headerlink" href="#2026-09-16" title="Permalink">&para;</a></h3>

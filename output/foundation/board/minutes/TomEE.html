@@ -281,6 +281,73 @@ most recent first. Generated from the published minutes.</p>
 <td>approved</td>
 </tr></tbody></table>
 <h2 id="reports">Reports<a class="headerlink" href="#reports" title="Permalink">&para;</a></h2>
+<h3 id="2026-11-18"><a href="2026/board_minutes_2026_11_18.html#attachment-CF">2026-11-18</a> &mdash; David Blevins<a class="headerlink" href="#2026-11-18" title="Permalink">&para;</a></h3>
+<pre>## Description:
+The mission of TomEE is the creation and maintenance of software related to
+the Jakarta EE Web Profile and Platform built on Apache Tomcat
+
+## Project Status:
+Current project status: Ongoing
+Issues for the board: None
+
+## Membership Data:
+Apache TomEE was founded 2007-05-15 (19 years ago) There are currently 36
+committers and 13 PMC members in this project. The Committer-to-PMC ratio is
+roughly 3:1.
+
+Community changes, past quarter:
+- No new PMC members. Last addition was Markus Jung on 2025-07-28.
+- No new committers. Last addition was Markus Jung on 2024-09-12.
+
+## Project Activity:
+Security took up most of this quarter. The project received the results of the
+Glasswing security scan of TomEE and its bundled components, and the scan
+found a large number of issues. Most of the team's time went into triaging,
+fixing and verifying them.
+
+We want to say clearly that this work happened because of the OSS AI grants
+given to the project's maintainers. With AI-assisted tooling, a small
+volunteer team could triage findings, reproduce them, write fixes and review
+patches much faster than before. Without the grants, a team our size could not
+have handled this many findings in a reasonable time. We are grateful to the
+sponsors for their support.
+
+About 30 security fixes and hardening changes went into main and were
+backported to the 10.x branch. Areas covered include MP-JWT, JAX-WS and
+WS-Security constraint handling, the identity stores and login modules,
+stateful bean passivation, the admin port, and the tomee-maven-plugin. We also
+removed several legacy modules to reduce the attack surface: openejb-ssh,
+openejb-hessian, openejb-common-cli and the standalone HTTP server in
+openejb-http.
+
+Two releases with these fixes came out this quarter:
+- TomEE 11.0.0-M2, the second milestone targeting Jakarta EE 11 and
+  MicroProfile 7.1
+- TomEE 10.3.0, the maintenance line, plus the security fixes. It moved to a
+  new minor version because the Johnzon 2.2.0 upgrade changes some behavior.
+
+With these releases out, we published 38 CVEs for the fixed issues. We have
+advised users to upgrade.
+
+Recent releases:
+- TomEE 11.0.0-M2 on 2026-11-10
+- TomEE 10.3.0 on 2026-11-10
+
+Work on Jakarta EE 11 continued alongside the security work. Changes included
+Jakarta Data transaction handling, MicroProfile Health deployment fixes, and
+improvements to the embedded runner and its JUnit 5 extension.
+
+## Community Health:
+This was our busiest quarter in years. Since 2026-08-10 there were 385 commits
+from 9 human contributors plus automation. 170 of those commits (44%) were
+automated dependency upgrades and BOM regeneration. 99 non-Dependabot pull
+requests were merged: 65 to main and 34 to the 10.x branch. JIRA shows 58
+issues created and 406 resolved, most of the resolved ones from clean-up work.
+
+The security effort showed how much a small group of active committers can do
+with good tooling. It also showed that the project depends heavily on very few
+people: two committers wrote about 85% of the human commits. Growing the
+contributor base is still our main long-term concern.</pre>
 <h3 id="2026-08-19"><a href="2026/board_minutes_2026_08_19.html#attachment-CH">2026-08-19</a> &mdash; David Blevins<a class="headerlink" href="#2026-08-19" title="Permalink">&para;</a></h3>
 <pre>## Description:
 
