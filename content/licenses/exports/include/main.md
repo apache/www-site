@@ -1,95 +1,27 @@
-This page provides detailed information on the export control status of the
-Apache Software Foundation's [products](#matrix), and pointers to
-the open-source code from which those products are built.
+This page provides general information on U.S. export control considerations for [Apache Software Foundation](/foundation/) products and preserves the Foundation's [historical product classification archive](#matrix).
 
-ASF projects and PMCs should consult our [guide to handling
-cryptography](/dev/crypto.html) in order to comply with our export
-policies.
+ASF projects and PMCs should consult [Handling Cryptography within an ASF Release](/legal/crypto.html) for internal release guidance.
 
-# Exporting ASF Products  {#exporting}
+# Exporting ASF Products {#exporting}
 
-[The Apache Software Foundation (ASF)](/foundation/)
-is a 501(c)(3) nonprofit charity based in the United States of America. All
-of our products are developed via online collaboration in public forums and
-distributed from a central server within the U.S. Therefore, U.S. export
-laws and regulations apply to our distributions and remain in force as
-products and technology are re-exported to different parties and places
-around the world. Information on export control classifications and
-associated restrictions may be required for exporting, re-exporting, record
-keeping, bundling/embedding of ASF products, encryption reporting, and
-shipping documentation. You can find more information on U.S. Export Regulations at [http://www.bis.doc.gov/](http://www.bis.doc.gov/).
+[The Apache Software Foundation (ASF)](/foundation/) is a 501(c)(3) nonprofit charity based in the United States of America. All of our products are developed through public online collaboration and distributed from servers within the U.S. As a result, U.S. export control laws and regulations may be relevant when parties export, re-export, bundle, or embed ASF software.
 
-The [Bureau of Industry and Security (BIS)](http://bxa.doc.gov/), a branch
-of the U.S. Department of Commerce, regulates exports through the [Export
-Administration Regulations
-(EAR)](http://www.access.gpo.gov/bis/ear/ear_data.html). The regulations
-describe export rules and restrictions on a wide range of commodities,
-technologies, and software. This document is no substitute for
-understanding those regulations; the ASF cannot anticipate how they might
-apply to third party distributions or for specific export decisions made by
-those parties. End-user, end-use and country of ultimate destination may
-affect export licensing requirements.
+The [Bureau of Industry and Security (BIS)](https://www.bis.gov/), a branch of the U.S. Department of Commerce, administers the [Export Administration Regulations (EAR)](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C). Under [15 CFR 742.15(b)](https://www.ecfr.gov/current/title-15/section-742.15) (as amended by BIS in March 2021) and [15 CFR 734.7(b)](https://www.ecfr.gov/current/title-15/section-734.7), publicly available open-source encryption source code using standard cryptography (and corresponding publicly available compiled object code) is **not subject to the EAR** upon publication, without requiring email notification to BIS or the NSA. Email notification under 15 CFR 742.15(b)(2) remains required only for publicly available source code implementing "non-standard cryptography" as defined in [15 CFR Part 772](https://www.ecfr.gov/current/title-15/part-772).
 
-The [ASF Product Classification Matrix](#matrix) is a general listing of
-ASF software products and their source links for which we have determined
-an export classification for that product as distributed by the Apache
-Software Foundation. Use the matrix in conjunction with the EAR
-to provide classification information to assist exporters in the
-export of ASF products and to provide guidance to BIS employees who seek
-the source code for ASF products. All export classification information
-contained in the matrix is subject to change without notice.
+This page is not legal advice and is no substitute for understanding applicable export regulations. The ASF provides open-source software "as is" under its licenses, is not a commercial vendor, and cannot provide export classifications for non-U.S. jurisdictions (such as EU dual-use classifications) or project-specific compliance certifications. Exporters and downstream distributors remain responsible for determining and complying with all export laws applicable in their jurisdictions.
 
-## Embargoed Destinations  {#embargoed}
+## Embargoed Destinations {#embargoed}
 
-You may **not** export or reexport, either directly or indirectly, ASF software and/or technical data to any destination subject to U.S. embargoes or
-trade sanctions, unless formally authorized by the U.S. Government. Note
-that the list of embargoed destinations is subject to change and the scope of
-what technology is included in the embargo is specific to each embargoed
-country. For the most current information on U.S. embargoed and sanctioned
-countries, see the U.S. [Export Administration
-Regulations](http://www.access.gpo.gov/bis/index.html) and [Treasury
-Department regulations](http://www.treas.gov/offices/enforcement/ofac/).
+You may **not** export or re-export, either directly or indirectly, ASF software or technical data in violation of U.S. embargoes or trade sanctions, unless formally authorized by the U.S. Government. Embargoed destinations and the scope of restricted items change over time. For current information on U.S. embargoed and sanctioned countries, see the [BIS Export Administration Regulations](https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C) and [U.S. Treasury OFAC Sanctions Programs](https://ofac.treasury.gov/sanctions-programs-and-country-information).
 
-## Denied Parties Lists  {#denied}
+## Denied Parties Lists {#denied}
 
-U.S. export regulations require that all international and domestic
-transactions be screened against the U.S. Government listing of prohibited
-end users. Shipments to certain individuals, organizations, or institutions
-who have violated U.S. export laws are prohibited. The United States
-government maintains [export prohibited
-lists](http://www.bis.doc.gov/ComplianceAndEnforcement/ListsToCheck.htm) ,
-including but not limited to the [Treasury Department's Specially
-Designated Nationals
-List](http://www.treas.gov/offices/eotffc/ofac/sdn/index.html) and
-[Commerce Department's Entity and Denied Persons
-Lists](http://bxa.doc.gov/dpl/Default.shtm).
+U.S. export regulations restrict transactions with prohibited end users and entities. For current U.S. Government screening lists, see the [Consolidated Screening List](https://www.trade.gov/consolidated-screening-list), which includes the [OFAC Specially Designated Nationals (SDN) List](https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists) and the Commerce Department's Entity and Denied Persons Lists.
 
-# ASF Product Classification Matrix  {#matrix}
+# ASF Product Classification Matrix (Historical Archive) {#matrix}
 
-The Apache Software Foundation (ASF) makes NO WARRANTY or representation
-that the information contained in the ASF Product Classification Matrix is
-accurate, current, or complete. It is your obligation as the exporter to
-comply with the current applicable requirements of United States export
-rules and regulations. Any use of such information by you is without
-recourse to the ASF and is at your own risk. The ASF is in no way
-responsible for any damages, whether direct, consequential, incidental, or
-otherwise, that you suffer as a result of using or relying upon such
-information for any purpose.
+The Apache Software Foundation (ASF) makes NO WARRANTY or representation that the information contained in the ASF Product Classification Matrix is accurate, current, or complete. It is your obligation as the exporter to comply with the current applicable requirements of United States and local export rules and regulations. Any use of such information by you is without recourse to the ASF and is at your own risk. The ASF is in no way responsible for any damages, whether direct, consequential, incidental, or otherwise, that you suffer as a result of using or relying upon such information for any purpose.
 
-Each ASF product is
-[classified](http://www.bis.doc.gov/licensing/exportingbasics.htm) with an
-Export Control Classification Number (ECCN) if it is believed to correspond
-to an entry in the Commerce Control List (CCL) and subject to the EAR. All
-ASF software is published in a publicly available source code form. Since
-software classified as ECCN 5d002 or 5D992 is [subject to the 
-EAR](http://www.access.gpo.gov/bis/ear/txt/734.txt), all ASF
-software product versions that do not fit those two classifications are
-noted as ECCN "Not determined" or not included in the matrix.
+**Archive notice:** This matrix was originally maintained to provide source code URLs for pre-2021 BIS Section 742.15(b) notification emails. Following the March 2021 BIS rule eliminating email notification requirements for publicly available standard cryptography, Apache projects using standard cryptography are no longer required to add or update entries here. Existing entries below are preserved as a historical archive for compatibility with prior references and notifications; new entries are added by ASF Legal Affairs only if a project implements non-standard cryptography requiring a BIS notification URL under 15 CFR 742.15(b)(2).
 
-The ASF exports products classified as [ECCN
-5D002](http://www.access.gpo.gov/bis/ear/txt/ccl5-pt2.txt) under the publicly-available exemption found in EAR Section 742.15(b),
-which applies to software containing or designed for use with encryption software 
-that is publicly available as open source. Note that exporters other than the
-ASF within the U.S. may or may not be eligible for the publicly-available exemption 
-in section 742.15(b), and it is each specific exporter's responsibility to understand 
-and comply with all export regulations applicable within their jurisdiction.
+Historically, ASF products that included or were designed to use encryption were listed below under ECCN 5D002 to reference the publicly available exemption in EAR Section 742.15(b), while products not listed or marked "Not determined" were not classified in this table. Exporters other than the ASF must independently evaluate how current EAR and local regulations apply to their specific distributions.
