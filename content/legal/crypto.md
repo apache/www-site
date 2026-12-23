@@ -13,7 +13,7 @@ For downstream users and exporters looking for general export compliance informa
 
 In March 2021, BIS amended [15 CFR 742.15(b)](https://www.ecfr.gov/current/title-15/section-742.15) to eliminate email notification requirements for publicly available encryption source code implementing **standard cryptography** (cryptographic algorithms and protocols adopted or approved by recognized international standards bodies such as IETF, NIST, IEEE, or ISO, including AES, TLS/HTTPS, SSH, RSA, and ECDSA).
 
-- Under **15 CFR 742.15(b)(1)**, publicly available (open-source) encryption source code using standard cryptography is **not subject to the EAR** upon publication, without sending an email notification to BIS or the NSA.
+- Under **15 CFR 742.15(b)(1)**, publicly available (open-source) encryption source code using standard cryptography is **not subject to the EAR** upon publication; there is no longer any need to send email notification to BIS or the NSA for such code.
 - Under **[15 CFR 734.7(b)](https://www.ecfr.gov/current/title-15/section-734.7)**, publicly available compiled object code (such as binaries, language packages, or container images) derived from qualifying publicly available source code receives the same treatment.
 - One-way cryptographic digests (such as SHA-256) and pure authentication or digital signature verification (such as JWT signature verification) do not trigger data-confidentiality encryption controls in the first place.
 
