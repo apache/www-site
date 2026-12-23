@@ -44,12 +44,16 @@ requirements of ASF policy on releases as described below, validate all
 cryptographic signatures, compile as provided, and test the result on their
 own platform.
 
-Release votes SHOULD remain open for at least 72 hours. See the next
-[Expedited Releases](#expedited-releases) section when considering a reduced
-voting period.
+Release votes SHOULD remain open for at least 72 hours. A shorter period is
+only allowed under a [PMC-defined voting period policy](#pmc-voting-periods)
+or as an [expedited release](#expedited-releases).
+
+A call for a release vote of less than 72 hours MUST either explain why the
+release is being expedited, or identify the applicable PMC voting period
+policy and when the vote may close.
 
 #### Expedited Releases {#expedited-releases}
-As stated above, the normal policy for releases is to allow 72 hours for
+As stated above, the default policy for releases is to allow 72 hours for
 release reviews and votes, however the review/voting period for a release
 can be reduced in exceptional circumstances.
 
@@ -66,13 +70,45 @@ Projects SHOULD give as much notice as possible for an expedited release in
 order to give project members a chance to make time to participate in the
 decision.
 
-Emails calling for a Release Vote that run for less than 72 hours MUST include
-an explanation of why the release is being expedited.
+A reduced voting period under this subsection is a deviation from the default
+policy and MUST be reported to the Board. Unless there are pressing reasons
+to inform the Board earlier, reporting can be done in the project's next
+scheduled board report.
 
-This policy already states that deviations from normal policy MUST be reported to
-the Board, but it is worth emphasising this here specifically for release votes
-with a reduced voting time. Unless there are pressing reasons to inform the Board
-earlier, reporting can be done in the project's next scheduled board report.
+#### PMC-Defined Voting Periods {#pmc-voting-periods}
+
+A Top-Level Project (TLP) PMC MAY adopt a written policy permitting release
+votes shorter than 72 hours for clearly defined categories of releases, while
+keeping 72 hours as the default for other releases. The rationale for the
+72-hour period still applies: the PMC and the development community must have
+a reasonable opportunity to review the candidate and take part in the decision
+to release.
+
+Adopting or amending such a policy requires a public PMC vote on the dev list
+open for at least 7 days, passing by
+[consensus approval](../foundation/glossary.html#ConsensusApproval) (at least
+three binding +1 votes and no binding -1 votes, based on votes cast and
+subject to any stricter project rules). Reverting to the 72-hour default
+requires only a simple majority of binding votes cast. The PMC MUST publish
+the policy and notify the Board before using it.
+
+Any such policy:
+
+- MUST clearly define the covered release categories, how advance notice or a
+  minimum voting period is provided, and when a vote may close.
+- MUST allow any member of the approving PMC to require the full 72 hours
+  without giving a reason, either for a specific release (upon advance notice
+  or before the vote closes) or in advance for a specified period with an
+  explicit end date.
+- MUST NOT relax any other requirement of Release approval, including the
+  approval threshold and individual verification of the candidate before
+  casting a binding +1.
+
+Votes conducted in compliance with a Board-notified policy under this section
+are not deviations under [Release Policy Administration](#administration) and
+do not need to be reported individually; the PMC SHOULD briefly summarize its
+use of the policy in its regular board reports. The Board MAY review, require
+changes to, or revoke a PMC's policy at any time.
 
 
 ### Publication  {#publication}
