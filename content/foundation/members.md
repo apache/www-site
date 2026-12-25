@@ -23,7 +23,7 @@ This table shows current members who have manually added themselves to it – it
 | abernal | Arturo Bernal Gimeno | [HttpComponents](https://hc.apache.org/), [JSPWiki](https://jspwiki.apache.org/), [httpd](https://httpd.apache.org/), [Tomcat](https://tomcat.apache.org/) |
 | abti | Abhishek Tiwari | [Gobblin](https://gobblin.apache.org) |
 | adc | Alan D. Cabrera |
-| adelbene | [Andrea Del Bene](https://twitter.com/andreaDelBene19) | [Wicket](http://wicket.apache.org/) |
+| adelbene | [Andrea Del Bene](https://x.com/andreaDelBene19) | [Wicket](http://wicket.apache.org/) |
 | adityasharma | Aditya Sharma | [OFBiz](https://ofbiz.apache.org), [Roller](https://roller.apache.org), [ComDev](https://community.apache.org) |
 | adrianocrestani | Adriano Crestani Campos |
 | aestrada | Adam Estrada | [SIS](http://sis.apache.org) |
@@ -242,8 +242,8 @@ This table shows current members who have manually added themselves to it – it
 | jrthomerson | [Jeremy Thomerson](http://jeremythomerson.com) |
 | jsdelfino | [Jean-Sebastien Delfino](http://jsdelfino.blogspot.com/) | [Tuscany](http://tuscany.apache.org/) , [Nuvem](https://incubator.apache.org/nuvem/)|
 | julianfoad | Julian Foad |
-| julien | [Julien Le Dem](https://twitter.com/J_) | [Parquet](http://parquet.apache.org) , [Arrow](http://arrow.apache.org), [Pig](http://pig.apache.org), [Tez](http://tez.apache.org) |
-| juzhiyuan | [Zhiyuan Ju](https://twitter.com/jjzhiyuan) | [APISIX](https://apisix.apache.org) |
+| julien | [Julien Le Dem](https://x.com/J_) | [Parquet](http://parquet.apache.org) , [Arrow](http://arrow.apache.org), [Pig](http://pig.apache.org), [Tez](http://tez.apache.org) |
+| juzhiyuan | [Zhiyuan Ju](https://x.com/jjzhiyuan) | [APISIX](https://apisix.apache.org) |
 | jvanzyl | [Jason van Zyl](http://www.sonatype.com/people/author/jason) |
 | jxue | Junkai Xue | [Helix](https://helix.apache.org/) |
 | jzemerick | Jeff Zemerick |
@@ -294,8 +294,8 @@ This table shows current members who have manually added themselves to it – it
 | mdedetrich | [Matthew de Detrich](https://github.com/mdedetrich) | [Pekko](https://pekko.apache.org) |
 | mduerig | Michael Dürig | [Jackrabbit](http://jackrabbit.apache.org/), [Chemistry](http://chemistry.apache.org/), [Sling](http://sling.apache.org/)|
 | meonkeys | [Adam Monsen](https://adammonsen.com) | [Fineract](https://fineract.apache.org) |
-| mfranklin | [Matt Franklin](http://twitter.com/mattfranklin) | [Rave](http://rave.apache.org), [Incubator](https://incubator.apache.org) |
-| mgrigorov | [Martin Tzvetanov Grigorov](https://twitter.com/mtgrigorov) | [Avro](http://avro.apache.org/), [Isis](http://isis.apache.org/), [Tomcat](https://tomcat.apache.org/), [Wicket](http://wicket.apache.org/) |
+| mfranklin | [Matt Franklin](https://x.com/mattfranklin) | [Rave](http://rave.apache.org), [Incubator](https://incubator.apache.org) |
+| mgrigorov | [Martin Tzvetanov Grigorov](https://x.com/mtgrigorov) | [Avro](http://avro.apache.org/), [Isis](http://isis.apache.org/), [Tomcat](https://tomcat.apache.org/), [Wicket](http://wicket.apache.org/) |
 | michi | [Michael Wechner](http://www.wyona.com/people/michael-wechner/index.html) | [Lenya](http://lenya.apache.org/) ; [Cocoon](http://cocoon.apache.org/)|
 | mikemccand | Michael McCandless |
 | milamber | [Bruno Demion](https://home.apache.org/~milamber/) | [JMeter](http://jmeter.apache.org/) , [CloudStack](http://cloudstack.apache.org/) |
@@ -364,7 +364,7 @@ This table shows current members who have manually added themselves to it – it
 | reschke | Julian Reschke |
 | reta | Andriy Redko | [CXF](https://cxf.apache.org/)|
 | rfrovarp | Richard Frovarp |
-| rgielen | [René Gielen](https://twitter.com/rgielen) | [Struts](https://struts.apache.org)|
+| rgielen | [René Gielen](https://x.com/rgielen) | [Struts](https://struts.apache.org)|
 | rgoers | Ralph Goers | [Cocoon](http://cocoon.apache.org/) , [Commons](https://commons.apache.org/) , [Logging](http://logging.apache.org/) , [Maven](http://maven.apache.org/) , [Portals](http://portals.apache.org/)|
 | rhillegas | Rick Hillegas | [Derby](http://db.apache.org/derby/)|
 | rhuijben | Bert Huijben | [Subversion](http://subversion.apache.org/)|
@@ -522,7 +522,7 @@ Members may choose to move to [emeritus](/foundation/bylaws.html#4.2) status by 
 | bdube | Brian M. Dubé |
 | berndf | [Bernd Fondermann](http://brainlounge.de) |
 | bhyde | Ben Hyde |
-| bigosmallm | [OmPrakash Muppirala](https://twitter.com/bigosmallm) | [Flex](http://flex.apache.org/), [Royale](http://royale.apache.org/) |
+| bigosmallm | [OmPrakash Muppirala](https://x.com/bigosmallm) | [Flex](http://flex.apache.org/), [Royale](http://royale.apache.org/) |
 | billbarker | William Barker |
 | bimargulies | Benson Margulies |
 | bloritsch | Berin Loritsch |
