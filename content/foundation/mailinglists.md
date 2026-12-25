@@ -166,7 +166,7 @@ foundation and its projects. It includes announcements of major software release
 projects, and other important news. This list only includes Messages posted by the Foundation; there is no discussion.  
 
 You may also be interested in 
-our official [@TheASF Twitter](https://twitter.com/TheASF) account, or the 
+our official [@TheASF X](https://x.com/TheASF) account, or the 
 [official ASF Blog](https://blogs.apache.org/foundation/).
 
 | Volume: | Low |
