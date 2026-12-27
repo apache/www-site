@@ -19,7 +19,7 @@ world's most popular Web server software since its creation in 1994.
 Evolving from the original eight developers (collectively known as "the
 Apache Group") who contributed code enhancements to the NCSA daemon Web
 server, The ASF today is a fully-distributed, non-profit organization
-comprising over {{asf_total_members_rounded}} individual Members and {{asf_committers_rounded}} Committers
+comprising at least {{asf_active_members_rounded}} individual Members and {{asf_committers_rounded}} Committers
 across six continents.
 
 The ASF's successful
