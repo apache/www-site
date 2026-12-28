@@ -45,12 +45,12 @@ cryptographic signatures, compile as provided, and test the result on their
 own platform.
 
 Release votes SHOULD remain open for at least 72 hours. A shorter period is
-only allowed under a [PMC-defined voting period policy](#pmc-voting-periods)
-or as an [expedited release](#expedited-releases).
+only allowed under [Shortened Voting Periods](#shortened-voting-periods) or
+[Expedited Releases](#expedited-releases).
 
 A call for a release vote of less than 72 hours MUST either explain why the
-release is being expedited, or identify the applicable PMC voting period
-policy and when the vote may close.
+release is being expedited, or note the PMC's adopted voting period and when
+the vote may close.
 
 #### Expedited Releases {#expedited-releases}
 As stated above, the default policy for releases is to allow 72 hours for
@@ -75,40 +75,39 @@ policy and MUST be reported to the Board. Unless there are pressing reasons
 to inform the Board earlier, reporting can be done in the project's next
 scheduled board report.
 
-#### PMC-Defined Voting Periods {#pmc-voting-periods}
+#### Shortened Voting Periods {#shortened-voting-periods}
 
-A Top-Level Project (TLP) PMC MAY adopt a written policy permitting release
-votes shorter than 72 hours for clearly defined categories of releases, while
-keeping 72 hours as the default for other releases. The rationale for the
-72-hour period still applies: the PMC and the development community must have
-a reasonable opportunity to review the candidate and take part in the decision
-to release.
+A Top-Level Project (TLP) PMC MAY opt into a shorter minimum release voting
+period of at least 24 hours (for example, 24 or 48 hours), measured from when
+the vote on the release candidate opens, for clearly defined release
+categories (such as patch or maintenance releases, small-delta release
+candidate re-cuts, or routine subproject/library releases), while keeping 72
+hours as the default for other releases such as major feature releases. See
+[Expedited Releases](#expedited-releases) when considering a voting period
+shorter than 24 hours.
 
-Adopting or amending such a policy requires a public PMC vote on the dev list
-open for at least 7 days, passing by
+To adopt or change a shortened voting period, the PMC MUST pass a public vote
+on its dev list open for at least 7 days by
 [consensus approval](../foundation/glossary.html#ConsensusApproval) (at least
 three binding +1 votes and no binding -1 votes, based on votes cast and
-subject to any stricter project rules). Reverting to the 72-hour default
-requires only a simple majority of binding votes cast. The PMC MUST publish
-the policy and notify the Board before using it.
+subject to any stricter project rules), publish the adopted scope and period
+in its documentation, and notify the Board before using it. Reverting to the
+72-hour default requires only a simple majority of binding votes cast.
 
-Any such policy:
+Under a shortened voting period:
 
-- MUST clearly define the covered release categories, how advance notice or a
-  minimum voting period is provided, and when a vote may close.
-- MUST allow any member of the approving PMC to require the full 72 hours
-  without giving a reason, either for a specific release (upon advance notice
-  or before the vote closes) or in advance for a specified period with an
-  explicit end date.
-- MUST NOT relax any other requirement of Release approval, including the
+- Any member of the approving PMC MAY require the full 72 hours without
+  giving a reason, either for a specific release (before the vote closes) or
+  in advance for a specified period with an explicit end date.
+- All other Release approval requirements remain unchanged, including the
   approval threshold and individual verification of the candidate before
   casting a binding +1.
 
-Votes conducted in compliance with a Board-notified policy under this section
+Votes conducted in compliance with a Board-notified shortened voting period
 are not deviations under [Release Policy Administration](#administration) and
 do not need to be reported individually; the PMC SHOULD briefly summarize its
-use of the policy in its regular board reports. The Board MAY review, require
-changes to, or revoke a PMC's policy at any time.
+use in its regular board reports. The Board MAY review, require changes to,
+or revoke a PMC's shortened voting period at any time.
 
 
 ### Publication  {#publication}
