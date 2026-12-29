@@ -24,7 +24,7 @@ reason to use the short form.
 > Established in 1999, the all-volunteer Foundation oversees more than sixty-five 
 > leading Open Source projects, including Apache HTTP Server -- the world's most 
 > popular Web server software. Through The ASF's meritocratic process known as 
-> "The Apache Way", over {{asf_members_rounded}} individual Members and {{asf_committers_rounded}} Committers successfully 
+> "The Apache Way", some {{asf_active_members_rounded}} individual Members and {{asf_committers_rounded}} Committers successfully
 > collaborate to develop freely available enterprise-grade software, benefiting 
 > millions of users worldwide: thousands of software solutions are distributed 
 > under the Apache License; and the community actively participates in ASF mailing 
