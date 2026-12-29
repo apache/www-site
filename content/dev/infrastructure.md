@@ -41,8 +41,6 @@ including the [committers index](https://people.apache.org/committer-index.html)
 
 ## Useful links  {#infra}
 
--  <a href="https://x.com/infrabot" target="_blank">Infrabot on X</a>
-
 -  <a href="https://blogs.apache.org/infra/" target="_blank">Infra's blog</a>
 
 -  <a href="https://infra.apache.org/infra-volunteer.html" target="_blank">Become an Infra volunteer</a> 
