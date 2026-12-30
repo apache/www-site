@@ -24,11 +24,11 @@ See Also: all [Trademark Resources][resources] and the [Corporate Recognition/Li
 These best practices are written from the perspective of Apache projects, podlings, and communities managing their own branded accounts
 in conjunction with a PMC.  In general, only the PMC has standing to speak officially on behalf of that Apache project as a whole.
 
-While we believe these are good practices for any social media, they apply in particular to any social media account name (Twitter, Facebook, YouTube, etc.) that includes an Apache project brand or trademark as part of the name.   When using the name or brand of a project as part of your social media name, most readers will see a direct connection to that project, and may believe it is an "official" voice.  Everyone is free to manage *personal* social media accounts as they choose; however if the social media account name includes an Apache brand these best practices should be followed.
+While we believe these are good practices for any social media, they apply in particular to any social media account name (X, Facebook, YouTube, etc.) that includes an Apache project brand or trademark as part of the name.   When using the name or brand of a project as part of your social media name, most readers will see a direct connection to that project, and may believe it is an "official" voice.  Everyone is free to manage *personal* social media accounts as they choose; however if the social media account name includes an Apache brand these best practices should be followed.
 
 ## Access to Project Social Media Accounts  {#access}
 
-Access to a project's social media accounts should be managed through the PMC.  To ensure fairness, and consistency when project members come and go, access should be through aggregation tools (like Hootsuite for Twitter) that do not require disseminating the underlying login credentials.  Relying on a single PMC member to control access is not recommended.  PMCs are responsible for managing these accounts, not Apache Infrastructure.
+Access to a project's social media accounts should be managed through the PMC.  To ensure fairness, and consistency when project members come and go, access should be through aggregation tools (like Hootsuite for X) that do not require disseminating the underlying login credentials.  Relying on a single PMC member to control access is not recommended.  PMCs are responsible for managing these accounts, not Apache Infrastructure.
 
 PMCs are free to use lazy consensus, voting, or an "all committers granted access" policy to control access as they see fit for the accounts they manage.  PMCs are encouraged to own social media accounts that use their primary branding where practical (i.e. if an outside entity or single committer owns the account, it's a good idea to see if they will donate it to the PMC).
 
@@ -73,8 +73,8 @@ If you're unclear on whether a post or item is OK, ask first on the appropriate 
 
 It's helpful to familiarize yourself with Apache's [Media and Analyst Relations pages](/press/) and [PMC brand management pages](/foundation/marks/pmcs.html).
 
-Some of the ASF's official Twitter accounts are [@TheASF](//twitter.com/theasf), [@ApacheCon](//twitter.com/apachecon), and [@ASFBrands](//twitter.com/asfbrands),
-and many projects run their own official Twitter accounts.
+Some of the ASF's official X accounts are [@TheASF](https://x.com/TheASF), [@ApacheCon](https://x.com/ApacheCon), and [@ASFBrands](https://x.com/ASFBrands),
+and many projects run their own official X accounts.
 
 ----
 **Nothing in this ASF webpage shall be interpreted to allow any
