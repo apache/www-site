@@ -312,6 +312,7 @@ You may NOT include the following licenses within Apache products:
 - Places restrictions on larger works:
     - [Apple Public Source License 2.0 (APSL-2.0)](https://spdx.org/licenses/APSL-2.0.html) (section 2.2(c))
         - However, inclusion of the dnsinfo.h file under APSL-2.0 is acceptable for software/use-cases intended to run on Apple hardware. 
+    - European Union Public Licence (EUPL) [1.0](https://spdx.org/licenses/EUPL-1.0.html), [1.1](https://spdx.org/licenses/EUPL-1.1.html), [1.2](https://spdx.org/licenses/EUPL-1.2.html)
     - [GNU GPL 1, 2, 3](https://www.opensource.org/licenses/gpl-license.php)
         - This includes the various exceptions available to GPL licenses, unless otherwise permitted elsewhere on this page (such as the GNU Classpath Exception).
     - [GNU Affero GPL 3](https://www.opensource.org/licenses/agpl-v3.html)
