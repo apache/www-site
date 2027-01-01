@@ -22,7 +22,7 @@ Links marked with 🔒 require ASF Member or Committer login.
 - [Applying the Apache License](/legal/apply-license.html) — How to correctly apply the Apache License to your project
 - [DMCA Designated Agent](/legal/dmca.html) — Digital Millennium Copyright Act designated agent for the ASF
 - [Export Control / Encryption Policy](/licenses/exports/) — U.S. export regulations applicable to Apache software distributions
-- [Handling Cryptography within an ASF Release](https://infra.apache.org/crypto.html) — Cryptography export notification requirements
+- [Handling Cryptography within an ASF Release](/legal/crypto.html) — Cryptography export policy for Apache releases
 - [Release Download Pages Policy](https://infra.apache.org/release-download-pages.html) — Requirements for project release download pages
 - [Docker Hub Policy](https://infra.apache.org/docker-hub-policy.html) — Policy for Apache projects publishing to Docker Hub
 - [CLA FAQ](/licenses/cla-faq.html) — Frequently asked questions about Contributor License Agreements

@@ -79,9 +79,9 @@ the ASF's AL 2.0 license, while also remaining pragmatic towards the needs
 of the user. Prior decisions may be viewed on the [previously asked
 questions](/legal/resolved.html) page.
 
-Finally, Apache projects record their export classifications
-[here](/licenses/exports/) and via a notice in a README file in the
-distribution as per the [crypto process](/dev/crypto.html).
+Finally, information about U.S. export controls and cryptography in Apache
+releases is documented on the [ASF Exports page](/licenses/exports/) and the
+[ASF Cryptography Policy](/legal/crypto.html).
 
 ### Project naming
 

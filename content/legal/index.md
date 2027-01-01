@@ -26,7 +26,7 @@ The following pages provide information for Apache Software Foundation committer
 | [Apache Software Foundation 3rd Party License Policy](/legal/resolved.html) | Information related to third-party license use in Apache Products |
 | [Source Header and Copyright Notice Policy](/legal/src-headers.html) | Instructions on the application of source headers to ASF source files |
 | [CLA FAQ](/licenses/cla-faq.html) | Questions related to signing our [Contributor License Agreements](/licenses/#clas) |
-| [Handling Cryptography within an ASF Release](/dev/crypto.html) | Cryptography Policy |
+| [Handling Cryptography within an ASF Release](/legal/crypto.html) | Cryptography Policy |
 | [Generative Tooling Guidance](/legal/generative-tooling.html) | Guidance relating to the use of Generative Tooling |
 
 
