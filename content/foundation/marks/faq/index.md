@@ -131,6 +131,18 @@ associated with your products or services in any way.
 See also the [Powered By Apache logo](/foundation/press/kit/) program.
 
 
+# May I display Apache logos in software UIs, connector pickers, or icon libraries for referential use?  {#referentialicons}
+
+Yes, without needing case-by-case written permission, provided your use is strictly referential and follows our [formal Trademark Policy](/foundation/marks/) and the guidelines below:
+
+- Use the unmodified official logo of the relevant Apache project, or the ASF oak leaf logo only when referring to The Apache Software Foundation itself. Do not use the standalone ASF oak leaf logo to represent a specific Apache project.
+- Use the logo solely to identify the Apache project, software format, integration, plugin, or the Foundation in contexts such as connector or target pickers, plugin listings, repository format lists, IDE dashboards, or third-party icon libraries.
+- Keep the logo artwork intact without combining it with other marks or altering its shape. Simple screen adaptations needed for software UIs or icon sets are permitted, including monochrome rendering for light or dark themes and omitting tiny &trade; or &reg; glyphs where they would be illegible at small icon sizes.
+- Provide standard [trademark attribution](#attribution) where appropriate for the medium (such as a footer, About screen, documentation page, or icon-library disclaimer), and do not imply ASF endorsement, sponsorship, or affiliation.
+
+Any use outside ordinary referential display still requires permission and remains subject to our full [Trademark Policy](/foundation/marks/), including [using Apache marks in product or connector names](#products), modifying or combining logos, or using logos on [published book covers](#titlelogo).
+
+
 # May I use Apache marks (names, logos) in software product names?  {#products}
 
 No, you may **not** use Apache trademarks - the names of any project or software product releases from the ASF -

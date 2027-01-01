@@ -28,6 +28,10 @@ The ASF’s brand guidelines and trademark policy ensure consistent use of our b
 
 *   [Logo Mark EMF](feather.emf)
 
+## Referential Use in Software UIs and Icon Libraries {#referential}
+
+Third parties displaying an unmodified official Apache project logo, or the ASF logo mark when referring to the Foundation itself, purely for routine referential identification in software UIs (such as connector pickers, plugin lists, or IDE dashboards) or third-party icon libraries do not need case-by-case written permission when following our [referential logo and icon FAQ](/foundation/marks/faq/#referentialicons). Simple screen adaptations such as monochrome rendering for light/dark themes and omitting illegible &trade;/&reg; marks at small icon sizes are permitted for these uses.
+
 ## Powered By Apache Logos  {#poweredby}
 
 “Powered By” logos can be used by the ASF community-at-large on websites, documentation, and other marketing materials.
@@ -43,7 +47,7 @@ Guidelines for the appropriate use of the “Powered By Apache” logos include:
 *   The preferred background color for the logo is white, however, the logo may appear on colored, black, or image/photographic backgrounds providing the logo's legibility is not compromised.
 *   The logo may be sized and produced in multiple file formats as required by the Project Management Committee, with a preferred minimum size of 80 pixels high in Web/online applications (where possible) to ensure legibility.
 *   The logo may not, under any circumstances, be incorporated with a third party's company name, product name, or logo(s), or adopt marks and/or logos that are confusingly similar to or imply improper association with The Apache Software Foundation.
-*   Third parties and programs are not allowed to use official Apache project logos and/or create alternate logos or identifying marks relating to any Apache project without written permission from the associated Project Management Committee and/or ASF Brand Management.
+*   Except for compliant referential display as described in our [Trademark FAQ](/foundation/marks/faq/#referentialicons), third parties and programs are not allowed to use official Apache project logos and/or create alternate logos or identifying marks relating to any Apache project without written permission from the associated Project Management Committee and/or ASF Brand Management.
 *   We have a [trademark use policy for the "Powered By" phrase][1]
 
 ### "Powered By" Logo  
