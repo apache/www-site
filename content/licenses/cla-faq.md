@@ -5,6 +5,7 @@ license: https://www.apache.org/licenses/LICENSE-2.0
 
 This page answers common queries that we receive about our contribution agreements. 
 
+* For general licensing information, see our [License Agreements page](/licenses/contributor-agreements.html)
 * For other licensing questions, see our [Licensing FAQ](../foundation/license-faq.html).
 * For non-licensing questions, see our [General FAQ](/foundation/preFAQ.html).
 
@@ -20,6 +21,8 @@ This page answers common queries that we receive about our contribution agreemen
 1.  [How do I use a PDF form filler with the license document?](#printer)
 
 1.  [How do I upload my public key?](#upload-key)
+
+1. [Can I use a shared github account or a shared email account on an ICLA?](#shared-account)
 
 If none of the above addresses your query, please check the [resources at
 the bottom of this page](#resources) for general information.
@@ -162,6 +165,13 @@ For the signature, use the **Edit** function and choose **Fill & Sign** to attac
 Upload your public key to one of the shared public key repositories:
 - [Ubuntu key server](https://keyserver.ubuntu.com)
 - [OpenGPG key server](https://keys.openpgp.org).
+
+### Can I use a shared github account or a shared email account on an ICLA? {#shared-account}
+
+No. Information on an ICLA must be owned by an individual and not shared with any other person. 
+Individual email addresses related to an employer are accepted but 
+personal non-employer email addresses are preferred, 
+e.g. thomasj@gmail.com is preferred over thomasj@corporate.com.
 
 ## Another place to look  {#resources}
 
